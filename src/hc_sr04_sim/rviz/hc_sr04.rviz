@@ -1,0 +1,10 @@
+Panels:
+- Class: rviz/Displays
+Name: Displays
+Visualization Manager:
+Global Options:
+Fixed Frame: ultrasonic_link
+Displays:
+- Class: rviz/Range
+Name: Ultrasonic
+Topic: /ultrasonic
